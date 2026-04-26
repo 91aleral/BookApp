@@ -1,0 +1,15 @@
+<Solution>
+  <Project Path="BookAPI.Application.Tests/BookAPI.Application.Tests.csproj" Id="f0cb0c33-8531-437b-be5b-934b3e9bdec5" />
+  <Project Path="BookAPI.Application/BookAPI.Application.csproj" Id="798b13e0-947f-4a52-9ad4-95e1bd28ff5e" />
+  <Project Path="BookAPI.Client/bookapi.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="BookAPI.Domain.Tests/BookAPI.Domain.Tests.csproj" Id="3c11d7d8-3807-46e3-b5b8-09d11cbbe121" />
+  <Project Path="BookAPI.Domain/BookAPI.Domain.csproj" Id="aa5172a1-01aa-475e-a982-908fb73b1eb4" />
+  <Project Path="BookAPI.Infrastructure.Tests/BookAPI.Infrastructure.Tests.csproj" Id="7a739b9f-2d67-4a9a-bb42-afa5fb710fe3" />
+  <Project Path="BookAPI.Infrastructure/BookAPI.Infrastructure.csproj" Id="1fb1d4b1-9e0f-4695-906e-04a93d9ef9b1" />
+  <Project Path="BookAPI.Server.Tests/BookAPI.Server.Tests.csproj" Id="622380dd-91b9-4db4-8bf5-7964e27f6bdd" />
+  <Project Path="BookAPI.Server/BookAPI.Server.csproj" />
+  <Project Path="BookAPI.Testing/BookAPI.Testing.csproj" Id="1c5c6624-2b96-4c81-8be7-4e33521a776f" />
+</Solution>
